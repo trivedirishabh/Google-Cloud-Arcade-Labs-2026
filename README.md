@@ -1,4 +1,4 @@
-# arcade-google-labs
+# Google-Cloud-Arcade-Labs-2026
 
 ## Disclaimer
 
